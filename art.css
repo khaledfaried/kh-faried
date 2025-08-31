@@ -1,0 +1,79 @@
+*{margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+  }
+  .mother{
+    background-color: black;
+    height: 22%;
+
+}
+.aaa{
+    background-color: rgb(39, 33, 33);
+    height: 88px;
+    padding-top: 27px;
+}
+.aaa input{
+    text-align: center;
+    padding-top: 15px;
+    margin-left: 30%;
+    border-radius: 44px;
+    color: tomato;
+    background-color: rgb(205, 219, 219);
+    width: 33%;
+    font-size: 20px;
+
+
+}
+.b a{
+    text-decoration: none;
+    color:white;
+    font-size: 22px;}
+    .b a:hover{
+        width: 100%;
+        background: rgb(210, 30, 30);
+        color: white;
+    }
+    .b{
+        padding-top: 9px;
+
+    }
+    .b ul{
+        margin-left: 55px;
+    }
+    .end table{
+        background-color: rgb(39, 33, 33);
+        color:white ;
+        font-size: 22px;
+        
+    }
+    .end table a{
+        text-decoration: none;
+        color: rgb(179, 0, 0);
+        line-height: 44px;
+        transition: cubic-bezier(1, 0, 0, 1);
+    }
+    .end table a:hover{
+        width: 100%;
+        background-color: rgb(179, 0, 0);
+        color: rgb(255, 255, 255);
+    }
+.bdrom table{
+ margin-left: 99px;
+
+ 
+}
+
+.bdrom table h4{
+    color: brown;
+    text-align: center;
+    text-decoration-line:line-through ;
+
+}
+.ww{
+    color: black;
+    text-align: left;
+    font-size: 22px;
+    text-align: center;
+    background-color: cadetblue;
+    border-radius: 44px;
+}
